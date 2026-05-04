@@ -1,0 +1,112 @@
+{
+  "Recipe": [
+    {
+      "id": 1,
+      "title": "Pasta Recipe",
+      "description": "A quick and easy pasta recipe.",
+      "image": "https://example.com/pasta.jpg",
+      "category": "Main Course",
+      "steps": "1. Boil water and cook pasta according to package instructions. 2. In a separate pan, sauté garlic and onions. 3. Add tomatoes and cook until soft. 4. Mix the cooked pasta with the sauce. 5. Serve with grated cheese on top.",
+
+      "ingredients": [
+        {
+          "name": "Pasta",
+          "quantity": "200g"
+        },
+        {
+          "name": "Garlic",
+          "quantity": "2 cloves"
+        },
+        {
+          "name": "Onions",
+          "quantity": "1"
+        },
+        {
+          "name": "Tomatoes",
+          "quantity": "3"
+        }
+      ],
+      "source": "user"
+    },
+    {
+      "id": 2,
+      "title": "Salad Recipe",
+      "description": "A fresh and healthy salad recipe.",
+      "image": "https://example.com/salad.jpg",
+      "category": "Appetizer",
+      "steps": "1. Chop the vegetables. 2. Mix the vegetables in a bowl. 3. Add dressing and toss the salad. 4. Serve chilled.",
+      "ingredients": [
+        {
+          "name": "Lettuce",
+          "quantity": "1 head"
+        },
+        {
+          "name": "Tomatoes",
+          "quantity": "2"
+        },
+        {
+          "name": "Cucumbers",
+          "quantity": "1"
+        },
+        {
+          "name": "Dressing",
+          "quantity": "2 tablespoons"
+        }
+      ],
+      "source": "user"
+    },
+    {
+      "id": 3,
+      "title": "Chocolate Cake Recipe",
+      "description": "A rich and moist chocolate cake recipe.",
+      "image": "https://example.com/chocolate_cake.jpg",
+      "category": "Dessert",
+      "steps": "1. Preheat the oven to 350°F (175°C). 2. In a bowl, mix flour, sugar, cocoa powder, baking powder, and salt. 3. Add eggs, milk, oil, and vanilla extract. 4. Mix until smooth. 5. Pour the batter into a greased cake pan. 6. Bake for 30-35 minutes or until a toothpick comes out clean.",
+      "ingredients": [
+        {
+          "name": "Flour",
+          "quantity": "2 cups"
+        },
+        {
+          "name": "Sugar",
+          "quantity": "1 cup"
+        },
+        {
+          "name": "Cocoa Powder",
+          "quantity": "1/2 cup"
+        },
+        {
+          "name": "Baking Powder",
+          "quantity": "1 teaspoon"
+        },
+        {
+          "name": "Salt",
+          "quantity": "1/2 teaspoon"
+        },
+        {
+          "name": "Eggs",
+          "quantity": "2"
+        },
+        {
+          "name": "Milk",
+          "quantity": "1 cup"
+        },
+        {
+          "name": "Oil",
+          "quantity": "1/2 cup"
+        },
+        {
+          "name": "Vanilla Extract",
+          "quantity": "1 teaspoon"
+        }
+      ],
+      "source": "user"
+    }
+  ],
+  "favorite": [
+    {
+      "id": 2,
+      "recipeId": 2
+    }
+  ]
+}
