@@ -1,5 +1,5 @@
 {
-  "Recipe": [
+  "recipes": [
     {
       "id": 1,
       "title": "Pasta Recipe",
@@ -7,23 +7,26 @@
       "image": "https://example.com/pasta.jpg",
       "category": "Main Course",
       "steps": "1. Boil water and cook pasta according to package instructions. 2. In a separate pan, sauté garlic and onions. 3. Add tomatoes and cook until soft. 4. Mix the cooked pasta with the sauce. 5. Serve with grated cheese on top.",
-
       "ingredients": [
         {
           "name": "Pasta",
-          "quantity": "200g"
+          "quantity": "200g",
+          "unit": "grams"
         },
         {
           "name": "Garlic",
-          "quantity": "2 cloves"
+          "quantity": "2 cloves",
+          "unit": "cloves"
         },
         {
           "name": "Onions",
-          "quantity": "1"
+          "quantity": "1",
+          "unit": "piece"
         },
         {
           "name": "Tomatoes",
-          "quantity": "3"
+          "quantity": "3",
+          "unit": "pieces"
         }
       ],
       "source": "user"
@@ -38,19 +41,23 @@
       "ingredients": [
         {
           "name": "Lettuce",
-          "quantity": "1 head"
+          "quantity": "1 head",
+          "unit": "head"
         },
         {
           "name": "Tomatoes",
-          "quantity": "2"
+          "quantity": "2",
+          "unit": "pieces"
         },
         {
           "name": "Cucumbers",
-          "quantity": "1"
+          "quantity": "1",
+          "unit": "piece"
         },
         {
           "name": "Dressing",
-          "quantity": "2 tablespoons"
+          "quantity": "2 tablespoons",
+          "unit": "tablespoons"
         }
       ],
       "source": "user"
@@ -65,42 +72,75 @@
       "ingredients": [
         {
           "name": "Flour",
-          "quantity": "2 cups"
+          "quantity": "2 cups",
+          "unit": "cups"
         },
         {
           "name": "Sugar",
-          "quantity": "1 cup"
+          "quantity": "1 cup",
+          "unit": "cup"
         },
         {
           "name": "Cocoa Powder",
-          "quantity": "1/2 cup"
+          "quantity": "1/2 cup",
+          "unit": "cup"
         },
         {
           "name": "Baking Powder",
-          "quantity": "1 teaspoon"
+          "quantity": "1 teaspoon",
+          "unit": "teaspoon"
         },
         {
           "name": "Salt",
-          "quantity": "1/2 teaspoon"
+          "quantity": "1/2 teaspoon",
+          "unit": "teaspoon"
         },
         {
           "name": "Eggs",
-          "quantity": "2"
+          "quantity": "2",
+          "unit": "pieces"
         },
         {
           "name": "Milk",
-          "quantity": "1 cup"
+          "quantity": "1 cup",
+          "unit": "cup"
         },
         {
           "name": "Oil",
-          "quantity": "1/2 cup"
+          "quantity": "1/2 cup",
+          "unit": "cup"
         },
         {
           "name": "Vanilla Extract",
-          "quantity": "1 teaspoon"
+          "quantity": "1 teaspoon",
+          "unit": "teaspoon"
         }
       ],
       "source": "user"
+    },
+    {
+      "title": "creating inside the DOM ",
+      "description": "creating inside the DOM ",
+      "ingredients": [
+        {
+          "name": "milk",
+          "quantity": "1",
+          "unit": "cup"
+        }
+      ],
+      "steps": "test",
+      "category": "Breakfast",
+      "recipeId": "",
+      "id": 4
+    },
+    {
+      "title": "creating new to test the ID creation",
+      "description": "creating new to test the ID creation",
+      "ingredients": [],
+      "steps": "",
+      "category": "",
+      "recipeId": "",
+      "id": 5
     }
   ],
   "favorite": [
