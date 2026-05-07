@@ -1,152 +1,322 @@
 {
   "recipes": [
     {
-      "id": 1,
-      "title": "Pasta Recipe",
-      "description": "A quick and easy pasta recipe.",
-      "image": "https://example.com/pasta.jpg",
-      "category": "Main Course",
-      "steps": "1. Boil water and cook pasta according to package instructions. 2. In a separate pan, sauté garlic and onions. 3. Add tomatoes and cook until soft. 4. Mix the cooked pasta with the sauce. 5. Serve with grated cheese on top.",
+      "title": "Carrot Cake",
+      "description": "Healthy carrot cake for kids",
       "ingredients": [
         {
-          "name": "Pasta",
-          "quantity": "200g",
-          "unit": "grams"
-        },
-        {
-          "name": "Garlic",
-          "quantity": "2 cloves",
-          "unit": "cloves"
-        },
-        {
-          "name": "Onions",
+          "name": "milk ",
           "quantity": "1",
-          "unit": "piece"
+          "unit": "cup"
         },
         {
-          "name": "Tomatoes",
+          "name": "honey",
           "quantity": "3",
-          "unit": "pieces"
-        }
-      ],
-      "source": "user"
-    },
-    {
-      "id": 2,
-      "title": "Salad Recipe",
-      "description": "A fresh and healthy salad recipe.",
-      "image": "https://example.com/salad.jpg",
-      "category": "Appetizer",
-      "steps": "1. Chop the vegetables. 2. Mix the vegetables in a bowl. 3. Add dressing and toss the salad. 4. Serve chilled.",
-      "ingredients": [
-        {
-          "name": "Lettuce",
-          "quantity": "1 head",
-          "unit": "head"
+          "unit": "spoon"
         },
         {
-          "name": "Tomatoes",
-          "quantity": "2",
-          "unit": "pieces"
-        },
-        {
-          "name": "Cucumbers",
+          "name": "wheat ",
           "quantity": "1",
-          "unit": "piece"
+          "unit": "cup"
         },
         {
-          "name": "Dressing",
-          "quantity": "2 tablespoons",
-          "unit": "tablespoons"
+          "name": "egg",
+          "quantity": "1",
+          "unit": ""
+        },
+        {
+          "name": "carrot ",
+          "quantity": "2",
+          "unit": ""
         }
       ],
-      "source": "user"
-    },
-    {
-      "id": 3,
-      "title": "Chocolate Cake Recipe",
-      "description": "A rich and moist chocolate cake recipe.",
-      "image": "https://example.com/chocolate_cake.jpg",
+      "steps": "1. preheat oven on 180 c\n2. mix all together\n3. pour into pan \n4. enjoy  ",
       "category": "Dessert",
-      "steps": "1. Preheat the oven to 350°F (175°C). 2. In a bowl, mix flour, sugar, cocoa powder, baking powder, and salt. 3. Add eggs, milk, oil, and vanilla extract. 4. Mix until smooth. 5. Pour the batter into a greased cake pan. 6. Bake for 30-35 minutes or until a toothpick comes out clean.",
-      "ingredients": [
-        {
-          "name": "Flour",
-          "quantity": "2 cups",
-          "unit": "cups"
-        },
-        {
-          "name": "Sugar",
-          "quantity": "1 cup",
-          "unit": "cup"
-        },
-        {
-          "name": "Cocoa Powder",
-          "quantity": "1/2 cup",
-          "unit": "cup"
-        },
-        {
-          "name": "Baking Powder",
-          "quantity": "1 teaspoon",
-          "unit": "teaspoon"
-        },
-        {
-          "name": "Salt",
-          "quantity": "1/2 teaspoon",
-          "unit": "teaspoon"
-        },
-        {
-          "name": "Eggs",
-          "quantity": "2",
-          "unit": "pieces"
-        },
-        {
-          "name": "Milk",
-          "quantity": "1 cup",
-          "unit": "cup"
-        },
-        {
-          "name": "Oil",
-          "quantity": "1/2 cup",
-          "unit": "cup"
-        },
-        {
-          "name": "Vanilla Extract",
-          "quantity": "1 teaspoon",
-          "unit": "teaspoon"
-        }
-      ],
-      "source": "user"
+      "favChecked": true,
+      "preperationTime": 20,
+      "cookingTime": 30,
+      "source": "user",
+      "id": 1
     },
     {
-      "title": "creating inside the DOM ",
-      "description": "creating inside the DOM ",
+      "title": "Bread",
+      "description": "Healthy bread for kids",
       "ingredients": [
         {
-          "name": "milk",
+          "name": "milk ",
           "quantity": "1",
           "unit": "cup"
+        },
+        {
+          "name": "honey",
+          "quantity": "3",
+          "unit": "spoon"
+        },
+        {
+          "name": "wheat ",
+          "quantity": "1",
+          "unit": "cup"
+        },
+        {
+          "name": "egg",
+          "quantity": "1",
+          "unit": ""
+        },
+        {
+          "name": "carrot ",
+          "quantity": "2",
+          "unit": ""
         }
       ],
-      "steps": "test",
-      "category": "Breakfast",
-      "recipeId": "",
+      "steps": "1. preheat oven on 180 c\n2. mix all together\n3. pour into pan \n4. enjoy  ",
+      "category": "Dessert",
+      "favChecked": true,
+      "preperationTime": 20,
+      "cookingTime": 30,
+      "source": "user",
+      "id": 2
+    },
+    {
+      "title": "Greek Salad",
+      "description": "Healthy Greek Salad for kids",
+      "ingredients": [
+        {
+          "name": "milk ",
+          "quantity": "1",
+          "unit": "cup"
+        },
+        {
+          "name": "honey",
+          "quantity": "3",
+          "unit": "spoon"
+        },
+        {
+          "name": "wheat ",
+          "quantity": "1",
+          "unit": "cup"
+        },
+        {
+          "name": "egg",
+          "quantity": "1",
+          "unit": ""
+        },
+        {
+          "name": "carrot ",
+          "quantity": "2",
+          "unit": ""
+        }
+      ],
+      "steps": "1. preheat oven on 180 c\n2. mix all together\n3. pour into pan \n4. enjoy  ",
+      "category": "Dessert",
+      "favChecked": true,
+      "preperationTime": 20,
+      "cookingTime": 30,
+      "source": "user",
+      "id": 3
+    },
+    {
+      "title": "Chicken Alfredo",
+      "description": "Healthy Chicken Alfredo for kids",
+      "ingredients": [
+        {
+          "name": "milk ",
+          "quantity": "1",
+          "unit": "cup"
+        },
+        {
+          "name": "honey",
+          "quantity": "3",
+          "unit": "spoon"
+        },
+        {
+          "name": "wheat ",
+          "quantity": "1",
+          "unit": "cup"
+        },
+        {
+          "name": "egg",
+          "quantity": "1",
+          "unit": ""
+        },
+        {
+          "name": "carrot ",
+          "quantity": "2",
+          "unit": ""
+        }
+      ],
+      "steps": "1. preheat oven on 180 c\n2. mix all together\n3. pour into pan \n4. enjoy  ",
+      "category": "Dessert",
+      "favChecked": true,
+      "preperationTime": 20,
+      "cookingTime": 30,
+      "source": "user",
       "id": 4
     },
     {
-      "title": "creating new to test the ID creation",
-      "description": "creating new to test the ID creation",
-      "ingredients": [],
-      "steps": "",
-      "category": "",
-      "recipeId": "",
+      "title": "Spaghetti",
+      "description": "Healthy Spaghetti for kids",
+      "ingredients": [
+        {
+          "name": "milk ",
+          "quantity": "1",
+          "unit": "cup"
+        },
+        {
+          "name": "honey",
+          "quantity": "3",
+          "unit": "spoon"
+        },
+        {
+          "name": "wheat ",
+          "quantity": "1",
+          "unit": "cup"
+        },
+        {
+          "name": "egg",
+          "quantity": "1",
+          "unit": ""
+        },
+        {
+          "name": "carrot ",
+          "quantity": "2",
+          "unit": ""
+        }
+      ],
+      "steps": "1. preheat oven on 180 c\n2. mix all together\n3. pour into pan \n4. enjoy  ",
+      "category": "Dessert",
+      "favChecked": true,
+      "preperationTime": 20,
+      "cookingTime": 30,
+      "source": "user",
       "id": 5
+    },
+    {
+      "title": "Steak",
+      "description": "Healthy Steak for kids",
+      "ingredients": [
+        {
+          "name": "milk ",
+          "quantity": "1",
+          "unit": "cup"
+        },
+        {
+          "name": "honey",
+          "quantity": "3",
+          "unit": "spoon"
+        },
+        {
+          "name": "wheat ",
+          "quantity": "1",
+          "unit": "cup"
+        },
+        {
+          "name": "egg",
+          "quantity": "1",
+          "unit": ""
+        },
+        {
+          "name": "carrot ",
+          "quantity": "2",
+          "unit": ""
+        }
+      ],
+      "steps": "1. preheat oven on 180 c\n2. mix all together\n3. pour into pan \n4. enjoy  ",
+      "category": "Dessert",
+      "favChecked": true,
+      "preperationTime": 20,
+      "cookingTime": 30,
+      "source": "user",
+      "id": 6
+    },
+    {
+      "title": "Pizza",
+      "description": "Healthy Pizza for kids",
+      "ingredients": [
+        {
+          "name": "milk ",
+          "quantity": "1",
+          "unit": "cup"
+        },
+        {
+          "name": "honey",
+          "quantity": "3",
+          "unit": "spoon"
+        },
+        {
+          "name": "wheat ",
+          "quantity": "1",
+          "unit": "cup"
+        },
+        {
+          "name": "egg",
+          "quantity": "1",
+          "unit": ""
+        },
+        {
+          "name": "carrot ",
+          "quantity": "2",
+          "unit": ""
+        }
+      ],
+      "steps": "1. preheat oven on 180 c\n2. mix all together\n3. pour into pan \n4. enjoy  ",
+      "category": "Dessert",
+      "favChecked": true,
+      "preperationTime": 20,
+      "cookingTime": 30,
+      "source": "user",
+      "id": 7
+    },
+    {
+      "title": "Burger",
+      "description": "Healthy Burger for kids",
+      "ingredients": [
+        {
+          "name": "milk ",
+          "quantity": "1",
+          "unit": "cup"
+        },
+        {
+          "name": "honey",
+          "quantity": "3",
+          "unit": "spoon"
+        },
+        {
+          "name": "wheat ",
+          "quantity": "1",
+          "unit": "cup"
+        },
+        {
+          "name": "egg",
+          "quantity": "1",
+          "unit": ""
+        },
+        {
+          "name": "carrot ",
+          "quantity": "2",
+          "unit": ""
+        }
+      ],
+      "steps": "1. preheat oven on 180 c\n2. mix all together\n3. pour into pan \n4. enjoy  ",
+      "category": "Dessert",
+      "favChecked": true,
+      "preperationTime": 20,
+      "cookingTime": 30,
+      "source": "user",
+      "id": 8
     }
   ],
-  "favorite": [
+  "calories": [
     {
-      "id": 2,
-      "recipeId": 2
+      "recipeId": 1,
+      "calories": "300",
+      "carbs": "40g",
+      "protein": "5g",
+      "fat": "10g",
+      "sugar": "20g",
+      "fiber": "5g",
+      "cholestrol": "50mg",
+      "sodium": "200mg",
+      "carbohydrates": "40g"
     }
   ]
 }
