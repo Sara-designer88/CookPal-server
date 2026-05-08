@@ -39,270 +39,350 @@
       "id": 1
     },
     {
-      "title": "Bread",
-      "description": "Healthy bread for kids",
+      "title": "Pancakes",
+      "description": "Fluffy breakfast pancakes",
       "ingredients": [
-        {
-          "name": "milk ",
-          "quantity": "1",
-          "unit": "cup"
-        },
-        {
-          "name": "honey",
-          "quantity": "3",
-          "unit": "spoon"
-        },
-        {
-          "name": "wheat ",
-          "quantity": "1",
-          "unit": "cup"
-        },
-        {
-          "name": "egg",
-          "quantity": "1",
-          "unit": ""
-        },
-        {
-          "name": "carrot ",
-          "quantity": "2",
-          "unit": ""
-        }
+        {"name": "flour", "quantity": "1", "unit": "cup"},
+        {"name": "milk", "quantity": "1", "unit": "cup"},
+        {"name": "egg", "quantity": "1", "unit": ""},
+        {"name": "sugar", "quantity": "2", "unit": "tbsp"},
+        {"name": "baking powder", "quantity": "1", "unit": "tsp"}
       ],
-      "steps": "1. preheat oven on 180 c\n2. mix all together\n3. pour into pan \n4. enjoy  ",
-      "category": "Dessert",
-      "favChecked": true,
-      "preperationTime": 20,
-      "cookingTime": 30,
+      "steps": "1. Mix dry ingredients\n2. Add wet ingredients\n3. Cook on griddle",
+      "category": "Breakfast",
+      "favChecked": false,
+      "preperationTime": 10,
+      "cookingTime": 15,
       "source": "user",
       "id": 2
     },
     {
-      "title": "Greek Salad",
-      "description": "Healthy Greek Salad for kids",
+      "title": "Avocado Toast",
+      "description": "Simple brunch avocado toast",
       "ingredients": [
-        {
-          "name": "milk ",
-          "quantity": "1",
-          "unit": "cup"
-        },
-        {
-          "name": "honey",
-          "quantity": "3",
-          "unit": "spoon"
-        },
-        {
-          "name": "wheat ",
-          "quantity": "1",
-          "unit": "cup"
-        },
-        {
-          "name": "egg",
-          "quantity": "1",
-          "unit": ""
-        },
-        {
-          "name": "carrot ",
-          "quantity": "2",
-          "unit": ""
-        }
+        {"name": "bread", "quantity": "2", "unit": "slices"},
+        {"name": "avocado", "quantity": "1", "unit": ""},
+        {"name": "salt", "quantity": "1", "unit": "pinch"},
+        {"name": "pepper", "quantity": "1", "unit": "pinch"}
       ],
-      "steps": "1. preheat oven on 180 c\n2. mix all together\n3. pour into pan \n4. enjoy  ",
-      "category": "Dessert",
+      "steps": "1. Toast bread\n2. Mash avocado\n3. Spread on toast\n4. Season",
+      "category": "Brunch",
       "favChecked": true,
-      "preperationTime": 20,
-      "cookingTime": 30,
+      "preperationTime": 5,
+      "cookingTime": 5,
       "source": "user",
       "id": 3
     },
     {
-      "title": "Chicken Alfredo",
-      "description": "Healthy Chicken Alfredo for kids",
+      "title": "Caesar Salad",
+      "description": "Classic Caesar salad",
       "ingredients": [
-        {
-          "name": "milk ",
-          "quantity": "1",
-          "unit": "cup"
-        },
-        {
-          "name": "honey",
-          "quantity": "3",
-          "unit": "spoon"
-        },
-        {
-          "name": "wheat ",
-          "quantity": "1",
-          "unit": "cup"
-        },
-        {
-          "name": "egg",
-          "quantity": "1",
-          "unit": ""
-        },
-        {
-          "name": "carrot ",
-          "quantity": "2",
-          "unit": ""
-        }
+        {"name": "lettuce", "quantity": "1", "unit": "head"},
+        {"name": "croutons", "quantity": "1", "unit": "cup"},
+        {"name": "parmesan", "quantity": "1/2", "unit": "cup"},
+        {"name": "caesar dressing", "quantity": "1/4", "unit": "cup"}
       ],
-      "steps": "1. preheat oven on 180 c\n2. mix all together\n3. pour into pan \n4. enjoy  ",
-      "category": "Dessert",
-      "favChecked": true,
-      "preperationTime": 20,
-      "cookingTime": 30,
+      "steps": "1. Chop lettuce\n2. Add croutons and cheese\n3. Toss with dressing",
+      "category": "Lunch",
+      "favChecked": false,
+      "preperationTime": 10,
+      "cookingTime": 0,
       "source": "user",
       "id": 4
     },
     {
-      "title": "Spaghetti",
-      "description": "Healthy Spaghetti for kids",
+      "title": "Grilled Chicken",
+      "description": "Juicy grilled chicken breast",
       "ingredients": [
-        {
-          "name": "milk ",
-          "quantity": "1",
-          "unit": "cup"
-        },
-        {
-          "name": "honey",
-          "quantity": "3",
-          "unit": "spoon"
-        },
-        {
-          "name": "wheat ",
-          "quantity": "1",
-          "unit": "cup"
-        },
-        {
-          "name": "egg",
-          "quantity": "1",
-          "unit": ""
-        },
-        {
-          "name": "carrot ",
-          "quantity": "2",
-          "unit": ""
-        }
+        {"name": "chicken breast", "quantity": "2", "unit": ""},
+        {"name": "olive oil", "quantity": "2", "unit": "tbsp"},
+        {"name": "garlic", "quantity": "2", "unit": "cloves"},
+        {"name": "salt", "quantity": "1", "unit": "tsp"},
+        {"name": "pepper", "quantity": "1", "unit": "tsp"}
       ],
-      "steps": "1. preheat oven on 180 c\n2. mix all together\n3. pour into pan \n4. enjoy  ",
-      "category": "Dessert",
+      "steps": "1. Marinate chicken\n2. Grill for 10 minutes each side",
+      "category": "Chicken",
       "favChecked": true,
-      "preperationTime": 20,
-      "cookingTime": 30,
+      "preperationTime": 15,
+      "cookingTime": 20,
       "source": "user",
       "id": 5
     },
     {
-      "title": "Steak",
-      "description": "Healthy Steak for kids",
+      "title": "Beef Steak",
+      "description": "Grilled beef steak",
       "ingredients": [
-        {
-          "name": "milk ",
-          "quantity": "1",
-          "unit": "cup"
-        },
-        {
-          "name": "honey",
-          "quantity": "3",
-          "unit": "spoon"
-        },
-        {
-          "name": "wheat ",
-          "quantity": "1",
-          "unit": "cup"
-        },
-        {
-          "name": "egg",
-          "quantity": "1",
-          "unit": ""
-        },
-        {
-          "name": "carrot ",
-          "quantity": "2",
-          "unit": ""
-        }
+        {"name": "beef steak", "quantity": "1", "unit": "lb"},
+        {"name": "salt", "quantity": "1", "unit": "tsp"},
+        {"name": "pepper", "quantity": "1", "unit": "tsp"},
+        {"name": "butter", "quantity": "1", "unit": "tbsp"}
       ],
-      "steps": "1. preheat oven on 180 c\n2. mix all together\n3. pour into pan \n4. enjoy  ",
-      "category": "Dessert",
-      "favChecked": true,
-      "preperationTime": 20,
-      "cookingTime": 30,
+      "steps": "1. Season steak\n2. Grill to desired doneness",
+      "category": "Beef",
+      "favChecked": false,
+      "preperationTime": 5,
+      "cookingTime": 10,
       "source": "user",
       "id": 6
     },
     {
-      "title": "Pizza",
-      "description": "Healthy Pizza for kids",
+      "title": "Baked Salmon",
+      "description": "Oven baked salmon",
       "ingredients": [
-        {
-          "name": "milk ",
-          "quantity": "1",
-          "unit": "cup"
-        },
-        {
-          "name": "honey",
-          "quantity": "3",
-          "unit": "spoon"
-        },
-        {
-          "name": "wheat ",
-          "quantity": "1",
-          "unit": "cup"
-        },
-        {
-          "name": "egg",
-          "quantity": "1",
-          "unit": ""
-        },
-        {
-          "name": "carrot ",
-          "quantity": "2",
-          "unit": ""
-        }
+        {"name": "salmon fillet", "quantity": "4", "unit": ""},
+        {"name": "lemon", "quantity": "1", "unit": ""},
+        {"name": "olive oil", "quantity": "2", "unit": "tbsp"},
+        {"name": "salt", "quantity": "1", "unit": "tsp"}
       ],
-      "steps": "1. preheat oven on 180 c\n2. mix all together\n3. pour into pan \n4. enjoy  ",
-      "category": "Dessert",
+      "steps": "1. Preheat oven\n2. Place salmon on baking sheet\n3. Bake for 15 minutes",
+      "category": "Seafood",
       "favChecked": true,
-      "preperationTime": 20,
-      "cookingTime": 30,
+      "preperationTime": 10,
+      "cookingTime": 15,
       "source": "user",
       "id": 7
     },
     {
-      "title": "Burger",
-      "description": "Healthy Burger for kids",
+      "title": "Spaghetti Bolognese",
+      "description": "Classic spaghetti with meat sauce",
       "ingredients": [
-        {
-          "name": "milk ",
-          "quantity": "1",
-          "unit": "cup"
-        },
-        {
-          "name": "honey",
-          "quantity": "3",
-          "unit": "spoon"
-        },
-        {
-          "name": "wheat ",
-          "quantity": "1",
-          "unit": "cup"
-        },
-        {
-          "name": "egg",
-          "quantity": "1",
-          "unit": ""
-        },
-        {
-          "name": "carrot ",
-          "quantity": "2",
-          "unit": ""
-        }
+        {"name": "spaghetti", "quantity": "1", "unit": "lb"},
+        {"name": "ground beef", "quantity": "1", "unit": "lb"},
+        {"name": "tomato sauce", "quantity": "2", "unit": "cups"},
+        {"name": "onion", "quantity": "1", "unit": ""},
+        {"name": "garlic", "quantity": "2", "unit": "cloves"}
       ],
-      "steps": "1. preheat oven on 180 c\n2. mix all together\n3. pour into pan \n4. enjoy  ",
-      "category": "Dessert",
-      "favChecked": true,
+      "steps": "1. Cook pasta\n2. Brown meat\n3. Add sauce and simmer\n4. Mix with pasta",
+      "category": "Dinner",
+      "favChecked": false,
       "preperationTime": 20,
       "cookingTime": 30,
       "source": "user",
       "id": 8
+    },
+    {
+      "title": "Chocolate Chip Cookies",
+      "description": "Chewy chocolate chip cookies",
+      "ingredients": [
+        {"name": "flour", "quantity": "2", "unit": "cups"},
+        {"name": "butter", "quantity": "1", "unit": "cup"},
+        {"name": "sugar", "quantity": "1", "unit": "cup"},
+        {"name": "chocolate chips", "quantity": "1", "unit": "cup"},
+        {"name": "egg", "quantity": "1", "unit": ""}
+      ],
+      "steps": "1. Cream butter and sugar\n2. Add egg\n3. Mix in flour and chips\n4. Bake at 350F for 10 minutes",
+      "category": "Dessert",
+      "favChecked": true,
+      "preperationTime": 15,
+      "cookingTime": 10,
+      "source": "user",
+      "id": 9
+    },
+    {
+      "title": "Cheese Sticks",
+      "description": "Crispy cheese sticks",
+      "ingredients": [
+        {"name": "cheese", "quantity": "8", "unit": "slices"},
+        {"name": "bread crumbs", "quantity": "1", "unit": "cup"},
+        {"name": "egg", "quantity": "1", "unit": ""}
+      ],
+      "steps": "1. Dip cheese in egg\n2. Coat with crumbs\n3. Fry until golden",
+      "category": "Snack",
+      "favChecked": false,
+      "preperationTime": 10,
+      "cookingTime": 5,
+      "source": "user",
+      "id": 10
+    },
+    {
+      "title": "Vegetable Stir Fry",
+      "description": "Mixed vegetable stir fry",
+      "ingredients": [
+        {"name": "broccoli", "quantity": "1", "unit": "cup"},
+        {"name": "carrot", "quantity": "1", "unit": ""},
+        {"name": "bell pepper", "quantity": "1", "unit": ""},
+        {"name": "soy sauce", "quantity": "2", "unit": "tbsp"},
+        {"name": "oil", "quantity": "1", "unit": "tbsp"}
+      ],
+      "steps": "1. Chop vegetables\n2. Heat oil\n3. Stir fry veggies\n4. Add soy sauce",
+      "category": "Vegetarian",
+      "favChecked": true,
+      "preperationTime": 10,
+      "cookingTime": 10,
+      "source": "user",
+      "id": 11
+    },
+    {
+      "title": "Banana Smoothie",
+      "description": "Refreshing banana smoothie",
+      "ingredients": [
+        {"name": "banana", "quantity": "2", "unit": ""},
+        {"name": "milk", "quantity": "1", "unit": "cup"},
+        {"name": "yogurt", "quantity": "1/2", "unit": "cup"},
+        {"name": "honey", "quantity": "1", "unit": "tbsp"}
+      ],
+      "steps": "1. Blend all ingredients\n2. Serve cold",
+      "category": "Drinks",
+      "favChecked": false,
+      "preperationTime": 5,
+      "cookingTime": 0,
+      "source": "user",
+      "id": 12
+    },
+    {
+      "title": "Garlic Bread",
+      "description": "Buttery garlic bread",
+      "ingredients": [
+        {"name": "bread", "quantity": "1", "unit": "loaf"},
+        {"name": "butter", "quantity": "1/2", "unit": "cup"},
+        {"name": "garlic", "quantity": "4", "unit": "cloves"},
+        {"name": "parsley", "quantity": "2", "unit": "tbsp"}
+      ],
+      "steps": "1. Mix butter with garlic and parsley\n2. Spread on bread\n3. Bake until toasted",
+      "category": "Side",
+      "favChecked": true,
+      "preperationTime": 10,
+      "cookingTime": 10,
+      "source": "user",
+      "id": 13
+    },
+    {
+      "title": "Tomato Soup",
+      "description": "Creamy tomato soup",
+      "ingredients": [
+        {"name": "tomatoes", "quantity": "6", "unit": ""},
+        {"name": "onion", "quantity": "1", "unit": ""},
+        {"name": "cream", "quantity": "1/2", "unit": "cup"},
+        {"name": "broth", "quantity": "2", "unit": "cups"}
+      ],
+      "steps": "1. Cook tomatoes and onion\n2. Blend\n3. Add cream and broth\n4. Simmer",
+      "category": "Others",
+      "favChecked": false,
+      "preperationTime": 15,
+      "cookingTime": 20,
+      "source": "user",
+      "id": 14
+    },
+    {
+      "title": "Scrambled Eggs",
+      "description": "Fluffy scrambled eggs",
+      "ingredients": [
+        {"name": "eggs", "quantity": "4", "unit": ""},
+        {"name": "milk", "quantity": "2", "unit": "tbsp"},
+        {"name": "butter", "quantity": "1", "unit": "tbsp"},
+        {"name": "salt", "quantity": "1", "unit": "pinch"}
+      ],
+      "steps": "1. Whisk eggs with milk\n2. Melt butter\n3. Cook eggs stirring",
+      "category": "Breakfast",
+      "favChecked": true,
+      "preperationTime": 5,
+      "cookingTime": 5,
+      "source": "user",
+      "id": 15
+    },
+    {
+      "title": "French Toast",
+      "description": "Sweet French toast",
+      "ingredients": [
+        {"name": "bread", "quantity": "4", "unit": "slices"},
+        {"name": "eggs", "quantity": "2", "unit": ""},
+        {"name": "milk", "quantity": "1/2", "unit": "cup"},
+        {"name": "cinnamon", "quantity": "1", "unit": "tsp"}
+      ],
+      "steps": "1. Dip bread in egg mixture\n2. Cook on skillet\n3. Serve with syrup",
+      "category": "Brunch",
+      "favChecked": false,
+      "preperationTime": 10,
+      "cookingTime": 10,
+      "source": "user",
+      "id": 16
+    },
+    {
+      "title": "Turkey Sandwich",
+      "description": "Simple turkey sandwich",
+      "ingredients": [
+        {"name": "bread", "quantity": "2", "unit": "slices"},
+        {"name": "turkey", "quantity": "4", "unit": "oz"},
+        {"name": "lettuce", "quantity": "1", "unit": "leaf"},
+        {"name": "tomato", "quantity": "1", "unit": "slice"}
+      ],
+      "steps": "1. Layer ingredients on bread\n2. Add mayo if desired",
+      "category": "Lunch",
+      "favChecked": true,
+      "preperationTime": 5,
+      "cookingTime": 0,
+      "source": "user",
+      "id": 17
+    },
+    {
+      "title": "Chicken Nuggets",
+      "description": "Homemade chicken nuggets",
+      "ingredients": [
+        {"name": "chicken breast", "quantity": "1", "unit": "lb"},
+        {"name": "breadcrumbs", "quantity": "1", "unit": "cup"},
+        {"name": "egg", "quantity": "1", "unit": ""},
+        {"name": "oil", "quantity": "1", "unit": "cup"}
+      ],
+      "steps": "1. Cut chicken into pieces\n2. Dip in egg and crumbs\n3. Fry until cooked",
+      "category": "Chicken",
+      "favChecked": false,
+      "preperationTime": 15,
+      "cookingTime": 10,
+      "source": "user",
+      "id": 18
+    },
+    {
+      "title": "Beef Tacos",
+      "description": "Spicy beef tacos",
+      "ingredients": [
+        {"name": "ground beef", "quantity": "1", "unit": "lb"},
+        {"name": "taco seasoning", "quantity": "1", "unit": "packet"},
+        {"name": "tortillas", "quantity": "8", "unit": ""},
+        {"name": "cheese", "quantity": "1", "unit": "cup"}
+      ],
+      "steps": "1. Cook beef with seasoning\n2. Fill tortillas\n3. Top with cheese",
+      "category": "Beef",
+      "favChecked": true,
+      "preperationTime": 10,
+      "cookingTime": 15,
+      "source": "user",
+      "id": 19
+    },
+    {
+      "title": "Shrimp Fried Rice",
+      "description": "Shrimp fried rice",
+      "ingredients": [
+        {"name": "rice", "quantity": "2", "unit": "cups"},
+        {"name": "shrimp", "quantity": "1", "unit": "lb"},
+        {"name": "vegetables", "quantity": "1", "unit": "cup"},
+        {"name": "soy sauce", "quantity": "2", "unit": "tbsp"},
+        {"name": "egg", "quantity": "1", "unit": ""}
+      ],
+      "steps": "1. Cook rice\n2. Stir fry shrimp and veggies\n3. Add rice and egg\n4. Season",
+      "category": "Seafood",
+      "favChecked": false,
+      "preperationTime": 20,
+      "cookingTime": 15,
+      "source": "user",
+      "id": 20
+    },
+    {
+      "title": "Lasagna",
+      "description": "Cheesy lasagna",
+      "ingredients": [
+        {"name": "lasagna noodles", "quantity": "12", "unit": ""},
+        {"name": "ground beef", "quantity": "1", "unit": "lb"},
+        {"name": "ricotta", "quantity": "15", "unit": "oz"},
+        {"name": "mozzarella", "quantity": "2", "unit": "cups"},
+        {"name": "tomato sauce", "quantity": "2", "unit": "cups"}
+      ],
+      "steps": "1. Cook noodles\n2. Brown meat\n3. Layer with cheeses and sauce\n4. Bake",
+      "category": "Dinner",
+      "favChecked": true,
+      "preperationTime": 30,
+      "cookingTime": 45,
+      "source": "user",
+      "id": 21
     }
   ],
   "calories": [
@@ -316,6 +396,246 @@
       "fiber": "5g",
       "cholestrol": "50mg",
       "sodium": "200mg",
+      "carbohydrates": "40g"
+    },
+    {
+      "recipeId": 2,
+      "calories": "350",
+      "carbs": "45g",
+      "protein": "6g",
+      "fat": "12g",
+      "sugar": "15g",
+      "fiber": "3g",
+      "cholestrol": "60mg",
+      "sodium": "250mg",
+      "carbohydrates": "45g"
+    },
+    {
+      "recipeId": 3,
+      "calories": "250",
+      "carbs": "30g",
+      "protein": "4g",
+      "fat": "15g",
+      "sugar": "5g",
+      "fiber": "8g",
+      "cholestrol": "0mg",
+      "sodium": "150mg",
+      "carbohydrates": "30g"
+    },
+    {
+      "recipeId": 4,
+      "calories": "200",
+      "carbs": "10g",
+      "protein": "8g",
+      "fat": "15g",
+      "sugar": "2g",
+      "fiber": "3g",
+      "cholestrol": "20mg",
+      "sodium": "300mg",
+      "carbohydrates": "10g"
+    },
+    {
+      "recipeId": 5,
+      "calories": "300",
+      "carbs": "0g",
+      "protein": "40g",
+      "fat": "15g",
+      "sugar": "0g",
+      "fiber": "0g",
+      "cholestrol": "100mg",
+      "sodium": "400mg",
+      "carbohydrates": "0g"
+    },
+    {
+      "recipeId": 6,
+      "calories": "400",
+      "carbs": "0g",
+      "protein": "50g",
+      "fat": "25g",
+      "sugar": "0g",
+      "fiber": "0g",
+      "cholestrol": "120mg",
+      "sodium": "500mg",
+      "carbohydrates": "0g"
+    },
+    {
+      "recipeId": 7,
+      "calories": "350",
+      "carbs": "5g",
+      "protein": "35g",
+      "fat": "20g",
+      "sugar": "0g",
+      "fiber": "0g",
+      "cholestrol": "80mg",
+      "sodium": "300mg",
+      "carbohydrates": "5g"
+    },
+    {
+      "recipeId": 8,
+      "calories": "500",
+      "carbs": "60g",
+      "protein": "25g",
+      "fat": "20g",
+      "sugar": "10g",
+      "fiber": "5g",
+      "cholestrol": "70mg",
+      "sodium": "600mg",
+      "carbohydrates": "60g"
+    },
+    {
+      "recipeId": 9,
+      "calories": "450",
+      "carbs": "55g",
+      "protein": "5g",
+      "fat": "25g",
+      "sugar": "30g",
+      "fiber": "2g",
+      "cholestrol": "50mg",
+      "sodium": "200mg",
+      "carbohydrates": "55g"
+    },
+    {
+      "recipeId": 10,
+      "calories": "300",
+      "carbs": "20g",
+      "protein": "15g",
+      "fat": "20g",
+      "sugar": "1g",
+      "fiber": "1g",
+      "cholestrol": "40mg",
+      "sodium": "350mg",
+      "carbohydrates": "20g"
+    },
+    {
+      "recipeId": 11,
+      "calories": "150",
+      "carbs": "20g",
+      "protein": "5g",
+      "fat": "8g",
+      "sugar": "5g",
+      "fiber": "5g",
+      "cholestrol": "0mg",
+      "sodium": "400mg",
+      "carbohydrates": "20g"
+    },
+    {
+      "recipeId": 12,
+      "calories": "200",
+      "carbs": "30g",
+      "protein": "5g",
+      "fat": "5g",
+      "sugar": "20g",
+      "fiber": "3g",
+      "cholestrol": "10mg",
+      "sodium": "100mg",
+      "carbohydrates": "30g"
+    },
+    {
+      "recipeId": 13,
+      "calories": "250",
+      "carbs": "30g",
+      "protein": "5g",
+      "fat": "12g",
+      "sugar": "2g",
+      "fiber": "2g",
+      "cholestrol": "20mg",
+      "sodium": "300mg",
+      "carbohydrates": "30g"
+    },
+    {
+      "recipeId": 14,
+      "calories": "180",
+      "carbs": "15g",
+      "protein": "5g",
+      "fat": "10g",
+      "sugar": "10g",
+      "fiber": "3g",
+      "cholestrol": "30mg",
+      "sodium": "400mg",
+      "carbohydrates": "15g"
+    },
+    {
+      "recipeId": 15,
+      "calories": "250",
+      "carbs": "2g",
+      "protein": "18g",
+      "fat": "18g",
+      "sugar": "1g",
+      "fiber": "0g",
+      "cholestrol": "400mg",
+      "sodium": "200mg",
+      "carbohydrates": "2g"
+    },
+    {
+      "recipeId": 16,
+      "calories": "300",
+      "carbs": "35g",
+      "protein": "10g",
+      "fat": "12g",
+      "sugar": "15g",
+      "fiber": "2g",
+      "cholestrol": "150mg",
+      "sodium": "250mg",
+      "carbohydrates": "35g"
+    },
+    {
+      "recipeId": 17,
+      "calories": "250",
+      "carbs": "25g",
+      "protein": "20g",
+      "fat": "8g",
+      "sugar": "5g",
+      "fiber": "2g",
+      "cholestrol": "30mg",
+      "sodium": "500mg",
+      "carbohydrates": "25g"
+    },
+    {
+      "recipeId": 18,
+      "calories": "350",
+      "carbs": "20g",
+      "protein": "30g",
+      "fat": "18g",
+      "sugar": "1g",
+      "fiber": "1g",
+      "cholestrol": "80mg",
+      "sodium": "400mg",
+      "carbohydrates": "20g"
+    },
+    {
+      "recipeId": 19,
+      "calories": "400",
+      "carbs": "30g",
+      "protein": "25g",
+      "fat": "20g",
+      "sugar": "2g",
+      "fiber": "3g",
+      "cholestrol": "60mg",
+      "sodium": "600mg",
+      "carbohydrates": "30g"
+    },
+    {
+      "recipeId": 20,
+      "calories": "450",
+      "carbs": "50g",
+      "protein": "25g",
+      "fat": "15g",
+      "sugar": "3g",
+      "fiber": "2g",
+      "cholestrol": "150mg",
+      "sodium": "700mg",
+      "carbohydrates": "50g"
+    },
+    {
+      "recipeId": 21,
+      "calories": "500",
+      "carbs": "40g",
+      "protein": "30g",
+      "fat": "25g",
+      "sugar": "8g",
+      "fiber": "3g",
+      "cholestrol": "100mg",
+      "sodium": "800mg",
       "carbohydrates": "40g"
     }
   ]
